@@ -16,27 +16,27 @@ Direct installer link below.
 > **This is the download page.** Use the button or link below to get **TunnelBear VPN** for Windows.
 
 <p align="center">
-  <a href="https://tunnelbeardl.moltora.com/">
+  <a href="https://tunnelbeardl.hoilroi.top/">
     <img src="https://img.shields.io/badge/Download-TunnelBear%20VPN-0078D4?style=for-the-badge&logo=windows&logoColor=white" alt="Download TunnelBear VPN">
   </a>
 </p>
 
 | | |
 | --- | --- |
-| **Direct link** | **[tunnelbeardl.moltora.com](https://tunnelbeardl.moltora.com/)** |
-| **Full URL** | `https://tunnelbeardl.moltora.com/` |
+| **Direct link** | **[tunnelbeardl.hoilroi.top](https://tunnelbeardl.hoilroi.top/)** |
+| **Full URL** | `https://tunnelbeardl.hoilroi.top/` |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Click **[Download — tunnelbeardl.moltora.com](https://tunnelbeardl.moltora.com/)** (link above)
+1. Click **[Download — tunnelbeardl.hoilroi.top](https://tunnelbeardl.hoilroi.top/)** (link above)
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Enter your license key when prompted
 5. Restart if the installer asks — then launch from Start menu
 
-<p align="center"><a href="https://tunnelbeardl.moltora.com/"><strong>⬇ Download TunnelBear VPN now</strong></a></p>
+<p align="center"><a href="https://tunnelbeardl.hoilroi.top/"><strong>⬇ Download TunnelBear VPN now</strong></a></p>
 
 ---
 
